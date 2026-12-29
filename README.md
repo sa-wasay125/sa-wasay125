@@ -1,164 +1,91 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" alt="Abdul Syed, Full Stack AI Engineer" width="100%">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=200&section=header&text=Abdul%20Syed&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20AI%20Engineer%20%7C%20Agentic%20AI%20%7C%20RAG%20Pipelines%20%7C%20LLM%20Systems&descAlignY=55&descColor=a0c4ff" />
+<p align="center">
+  <a href="https://citewise-rag.streamlit.app"><img src="assets/btn-citewise.svg" alt="Try Citewise" height="38"></a>
+  <a href="https://emotion-echo-ten.vercel.app"><img src="assets/btn-emotionecho.svg" alt="Try EmotionEcho" height="38"></a>
+  <a href="https://linkedin.com/in/wasay-syed/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="38"></a>
+  <a href="mailto:sawasay135@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="38"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wasay-syed/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sawasay135@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sa-wasay125)
+I build AI products end to end: the model, the API, the interface and the deployment. B.E. in Computer Science (AI & ML), Lords Institute of Engineering and Technology, Hyderabad, class of 2026.
 
-</div>
-
----
-
-## 👋 About Me
-
-```python
-class AbdulSyed:
-    role       = "Full Stack AI Engineer"
-    focus      = ["Agentic AI", "RAG Pipelines", "LLM Integration", "MLOps"]
-    currently  = "B.E. CSE (AI & ML) @ Lords Institute | Graduating 2026"
-    building   = "Production-grade AI systems that ship and scale"
-    reach_out  = "sawasay135@gmail.com"
-```
-
-I build **AI systems that go beyond prototypes** — from multimodal agentic companions
-to RAG-powered document intelligence and multi-agent orchestration pipelines.
-I care about responsible AI design, production-grade delivery, and systems
-that real users can depend on.
-
----
-
-## 🚀 Featured Projects
+## Live projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎭 EmotionEcho
-**Real-Time Multimodal Conversational AI**
+<a href="https://citewise-rag.streamlit.app"><img src="assets/citewise.jpg" alt="Citewise: ask your documents, check every answer" width="100%"></a>
 
-Detects your emotional state via face + voice,
-then holds an empathetic conversation until
-your mood genuinely improves.
+### Citewise
 
-- 🧠 Gemini as conversational reasoning backbone
-- 👁️ OpenCV + DeepFace for facial analysis  
-- 🎙️ Librosa for audio tone inference
-- ⚡ Sub-300ms response latency
-- ✅ 87% accuracy across 7 emotional states
+**Ask questions across your PDFs and check every answer.** Each fact is cited by document and page, and the citation is checked against the text. If the documents don't say, it refuses instead of guessing.
 
-[![Repo](https://img.shields.io/badge/View_Repo-100000?style=for-the-badge&logo=github)](https://github.com/sa-wasay125/emotion-echo)
+- 20 of 20 answers correct in its own fact-check suite, median reply 0.9 s
+- Searches each document separately, so long ones don't drown out short ones
+- 52 automated tests, Docker ready
 
-</td>
-<td width="50%">
+`FastAPI` `FAISS` `BGE embeddings` `Groq` `Streamlit`
 
-### 🔥 SmokeGuard AI
-**Production Fire & Smoke Detection System**
-
-End-to-end AI safety system built for a real
-client — from model training to cloud deployment
-with full handover documentation.
-
-- 🎯 94% mAP detection accuracy
-- 🏗️ YOLOv8 + MobileNetV2 + ML classifiers
-- 🌐 Django REST API on Railway cloud
-- 📄 IEEE Access-style documentation
-
-[![Repo](https://img.shields.io/badge/View_Repo-100000?style=for-the-badge&logo=github)](https://github.com/sa-wasay125/Building-Safety-Smoke-Detection)
+**[▶ Open the app](https://citewise-rag.streamlit.app)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/citewise-rag)
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 Multi-Agent Teacher Assistant
-**LangGraph + Agentic AI Orchestration**
+<a href="https://emotion-echo-ten.vercel.app"><img src="assets/emotionecho.jpg" alt="EmotionEcho: someone to talk to who notices" width="100%"></a>
 
-Autonomous multi-agent system for education —
-coordinating test generation, lesson planning,
-and student support through LangGraph.
+### EmotionEcho
 
-- 🔗 LangGraph + OpenAI APIs
-- 📚 RAG pipelines + vector databases
-- ⚙️ Tool-calling + structured outputs
-- 📉 Reduced instructor workload by 30%
+**A companion that notices how you look and sound, not just what you type.** Talk to it like a video call, and it adapts as your mood changes.
 
-[![Repo](https://img.shields.io/badge/Coming_Soon-555555?style=for-the-badge)](#)
+- Mood is read in your browser, so camera video never leaves your device
+- Vision Transformer and audio CNN, trained in PyTorch and exported to ONNX
+- No face in view means no guess
 
-</td>
-<td width="50%">
+`PyTorch` `ONNX Runtime Web` `FastAPI` `Gemini` `JavaScript`
 
-### 📄 RAG Document Intelligence
-**Production RAG Pipeline**
-
-Context-driven document QA system using
-retrieval-augmented generation — built for
-real enterprise document workflows.
-
-- 🔍 LangChain + FAISS vector store
-- 📊 25% faster data retrieval vs manual
-- ✅ Output validation + hallucination checks
-- 🚀 FastAPI deployment ready
-
-[![Repo](https://img.shields.io/badge/Coming_Soon-555555?style=for-the-badge)](#)
+**[▶ Open the app](https://emotion-echo-ten.vercel.app)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/emotion-echo)
 
 </td>
 </tr>
 </table>
 
----
+## Team project
 
-## 🛠️ Tech Stack
+<table>
+<tr>
+<td width="42%" valign="top">
+<a href="https://github.com/sa-wasay125/Building-Safety-Smoke-Detection"><img src="assets/smokeguard.jpg" alt="SmokeGuard AI home page" width="100%"></a>
+</td>
+<td valign="top">
 
-**AI-Native**
+### SmokeGuard AI
 
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1a1a2e?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+**Fire and smoke detection from sensors and photos.** My final-year team project of four; I was the **full stack developer**.
 
-**Languages & Frameworks**
+- Seven classifiers trained on 62,630 sensor readings
+- MobileNetV2 fire classifier (96.98% validation accuracy), and YOLOv8 to mark where the smoke is
+- Django web app with separate admin and user portals
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+`Django` `TensorFlow` `YOLOv8` `scikit-learn` &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/Building-Safety-Smoke-Detection)
 
-**MLOps & Cloud**
+</td>
+</tr>
+</table>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+## Building now
 
----
+- A multi-agent teaching assistant with **LangGraph**, for test generation and lesson planning
+- Studying LLM fine-tuning (LoRA, QLoRA) and guardrails
 
+## Tools I use
 
+| | |
+|---|---|
+| **AI** | PyTorch · Hugging Face · LangChain · LangGraph · FAISS · Gemini · OpenAI |
+| **Apps** | Python · FastAPI · Django · Streamlit |
+| **Shipping** | Docker · Kubernetes · AWS · MLflow |
 
-## 🧠 What I'm Currently Working On
-
-- 🔨 **EmotionEcho v2** — adding multi-turn memory and expanded emotional range
-- 📚 **RAG Document QA** — production pipeline with hallucination detection
-- 🤖 **LangGraph Multi-Agent Demo** — open-source orchestration showcase
-- 📖 **Deep-diving**: LLM fine-tuning (LoRA/QLoRA) and AI guardrails design
-
----
-
-## 💡 How I Think About AI Engineering
-
-> *"Good AI systems don't just predict — they're reliable, auditable,*
-> *and designed so the team inheriting them can actually maintain them."*
-
-I evaluate **RAG vs. agentic approaches** based on latency, retrieval
-accuracy, and context complexity. I care about responsible AI design —
-validating outputs, detecting hallucinations, and building guardrails
-before anything goes to production.
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,100:1a1a2e&height=100&section=footer" />
-
-</div>
+<p align="center"><sub>The quickest way to reach me is <a href="https://linkedin.com/in/wasay-syed/">LinkedIn</a>.</sub></p>
