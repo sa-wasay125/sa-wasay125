@@ -1,91 +1,130 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Abdul Syed, Full Stack AI Engineer" width="100%">
+  <img src="assets/banner.webp" alt="Abdul Wasay Syed, AI/ML Engineer. I build AI products end to end." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://citewise-rag.streamlit.app"><img src="assets/btn-citewise.svg" alt="Try Citewise" height="38"></a>
-  <a href="https://emotion-echo-ten.vercel.app"><img src="assets/btn-emotionecho.svg" alt="Try EmotionEcho" height="38"></a>
-  <a href="https://linkedin.com/in/wasay-syed/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="38"></a>
-  <a href="mailto:sawasay135@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="38"></a>
+  <a href="https://citewise-rag.streamlit.app"><img src="assets/btn-citewise.svg" alt="Try Citewise" height="40"></a>
+  <a href="https://emotion-echo-ten.vercel.app"><img src="assets/btn-emotionecho.svg" alt="Try Emotion Echo" height="40"></a>
+  <a href="https://www.linkedin.com/in/wasay-syed/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+  <a href="mailto:sawasay135@gmail.com"><img src="assets/btn-email.svg" alt="Email me" height="40"></a>
 </p>
 
-I build AI products end to end: the model, the API, the interface and the deployment. B.E. in Computer Science (AI & ML), Lords Institute of Engineering and Technology, Hyderabad, class of 2026.
+I'm an AI/ML Engineer at Smart Softech Services in Hyderabad. I work on LLM apps, RAG, agents and computer vision, and I take them the whole way: the model, the API, the interface and the deployment.
 
-## Live projects
+## Try them now
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-<a href="https://citewise-rag.streamlit.app"><img src="assets/citewise.jpg" alt="Citewise: ask your documents, check every answer" width="100%"></a>
+<a href="https://citewise-rag.streamlit.app"><img src="assets/citewise.webp" alt="Citewise answering a question with page citations" width="100%"></a>
 
 ### Citewise
 
-**Ask questions across your PDFs and check every answer.** Each fact is cited by document and page, and the citation is checked against the text. If the documents don't say, it refuses instead of guessing.
+**Ask your PDFs a question and check every answer.** It names the document and page behind each fact, and refuses when the evidence isn't there.
 
-- 20 of 20 answers correct in its own fact-check suite, median reply 0.9 s
-- Searches each document separately, so long ones don't drown out short ones
-- 52 automated tests, Docker ready
+- 20 of 20 on its own fact-check suite, median reply 0.9 s
+- Searches each document separately, so long files don't drown out short ones
+- 52 automated tests
 
-`FastAPI` `FAISS` `BGE embeddings` `Groq` `Streamlit`
+`FastAPI` `FAISS` `BGE embeddings` `Groq` `Streamlit` `Docker`
 
-**[▶ Open the app](https://citewise-rag.streamlit.app)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/citewise-rag)
+**[Open the app](https://citewise-rag.streamlit.app)** · [Code](https://github.com/sa-wasay125/citewise-rag)
 
 </td>
 <td width="50%" valign="top">
+<a href="https://emotion-echo-ten.vercel.app"><img src="assets/emotionecho.webp" alt="An Emotion Echo conversation" width="100%"></a>
 
-<a href="https://emotion-echo-ten.vercel.app"><img src="assets/emotionecho.jpg" alt="EmotionEcho: someone to talk to who notices" width="100%"></a>
+### Emotion Echo
 
-### EmotionEcho
+**A companion that notices how you look and sound, not just what you type.** It adapts its replies as your mood changes.
 
-**A companion that notices how you look and sound, not just what you type.** Talk to it like a video call, and it adapts as your mood changes.
+- Reads mood in your browser, so your camera video never leaves your device
+- Vision Transformer for the face, CNN for the voice, exported from PyTorch to ONNX
+- 34 backend tests
 
-- Mood is read in your browser, so camera video never leaves your device
-- Vision Transformer and audio CNN, trained in PyTorch and exported to ONNX
-- No face in view means no guess
+`PyTorch` `ONNX Runtime Web` `FastAPI` `Gemini` `Vercel`
 
-`PyTorch` `ONNX Runtime Web` `FastAPI` `Gemini` `JavaScript`
-
-**[▶ Open the app](https://emotion-echo-ten.vercel.app)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/emotion-echo)
+**[Open the app](https://emotion-echo-ten.vercel.app)** · [Code](https://github.com/sa-wasay125/emotion-echo)
 
 </td>
 </tr>
 </table>
 
-## Team project
+## More projects
 
 <table>
 <tr>
-<td width="42%" valign="top">
-<a href="https://github.com/sa-wasay125/Building-Safety-Smoke-Detection"><img src="assets/smokeguard.jpg" alt="SmokeGuard AI home page" width="100%"></a>
+<td width="50%" valign="top">
+<a href="https://sa-wasay125.github.io/wic-download/"><img src="assets/wic.webp" alt="WIC, the wireless intraoral camera app" width="100%"></a>
+
+### WIC
+
+**A dental camera app with AI that works offline.** Built at Smart Softech Services. It streams live HD video from a Wi-Fi camera and flags 14 types of finding on panoramic X-rays, for a dentist to confirm.
+
+Windows, Android and macOS, with an iPhone demo.
+
+**[See it and download](https://sa-wasay125.github.io/wic-download/)**
+
 </td>
-<td valign="top">
+<td width="50%" valign="top">
+<img src="assets/roadwarden.webp" alt="RoadWarden: traffic violations, detected on a plain CPU" width="100%">
+
+### RoadWarden
+
+**Spots six types of traffic violation without a GPU.** It gave 2 false alarms in simulated traffic, where a naive baseline gave 1,332. Real-road testing is still to come.
+
+`YOLO` `ByteTrack` `OpenCV` `OpenVINO`
+
+In development · code on request
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sa-wasay125/Building-Safety-Smoke-Detection"><img src="assets/smokeguard.webp" alt="SmokeGuard AI marking smoke in a photo" width="100%"></a>
 
 ### SmokeGuard AI
 
-**Fire and smoke detection from sensors and photos.** My final-year team project of four; I was the **full stack developer**.
+**Finds fire and smoke from sensors and photos.** Final-year team project of four, where I was the full stack developer. The fire classifier reached 96.98% validation accuracy.
 
-- Seven classifiers trained on 62,630 sensor readings
-- MobileNetV2 fire classifier (96.98% validation accuracy), and YOLOv8 to mark where the smoke is
-- Django web app with separate admin and user portals
+`Django` `TensorFlow` `YOLOv8` `scikit-learn`
 
-`Django` `TensorFlow` `YOLOv8` `scikit-learn` &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/Building-Safety-Smoke-Detection)
+[Code and screenshots](https://github.com/sa-wasay125/Building-Safety-Smoke-Detection)
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sa-wasay125/PulmoScanAI"><img src="assets/pulmoscan.webp" alt="PulmoScan AI logo" width="100%"></a>
+
+### PulmoScan AI
+
+**Screens chest X-rays for tuberculosis and shows where it looked.** Team hackathon project (Datanyx, Hyderabad). A research prototype, not a diagnostic tool.
+
+`PyTorch` `Grad-CAM` `FastAPI`
+
+[Code](https://github.com/sa-wasay125/PulmoScanAI)
 
 </td>
 </tr>
 </table>
 
-## Building now
+## Where I've worked
 
-- A multi-agent teaching assistant with **LangGraph**, for test generation and lesson planning
-- Studying LLM fine-tuning (LoRA, QLoRA) and guardrails
+| | | |
+|---|---|---|
+| **Smart Softech Services** | AI/ML Engineer, Feb 2026 to now | Hospital workflow automation, HL7/FHIR interfaces, dental imaging AI, an LLM assistant for clinicians |
+| **Amazon** | AI/ML Engineer Extern, Dec 2025 to Feb 2026 | NLP pipeline for 10K+ transcripts, sentiment analysis, dashboards |
+| **TechZone Academy** | AI/ML Engineer Intern, Mar to Jul 2025 | Multi-agent teaching assistant with LangGraph, RAG evaluation |
+| **RAM Infotech** | AI/ML Engineer Intern, Nov to Dec 2024 | RAG over insurance policies, claim-risk modelling |
+
+B.E. in Computer Science (AI & ML), Lords Institute of Engineering and Technology, Hyderabad, 2026.
 
 ## Tools I use
 
 | | |
 |---|---|
-| **AI** | PyTorch · Hugging Face · LangChain · LangGraph · FAISS · Gemini · OpenAI |
-| **Apps** | Python · FastAPI · Django · Streamlit |
-| **Shipping** | Docker · Kubernetes · AWS · MLflow |
+| **LLMs and agents** | LangChain · LangGraph · LlamaIndex · FAISS · Groq · Gemini · OpenAI |
+| **Models and vision** | PyTorch · TensorFlow · Hugging Face · scikit-learn · OpenCV · YOLO · ONNX |
+| **Apps and deployment** | Python · SQL · FastAPI · Django · Streamlit · Docker · AWS · MLflow |
+| **Healthcare systems** | HL7 v2 · FHIR · DICOM · Mirth · UiPath |
 
-<p align="center"><sub>The quickest way to reach me is <a href="https://linkedin.com/in/wasay-syed/">LinkedIn</a>.</sub></p>
+<p align="center">Want to talk? <a href="mailto:sawasay135@gmail.com">sawasay135@gmail.com</a> or <a href="https://www.linkedin.com/in/wasay-syed/">LinkedIn</a></p>
