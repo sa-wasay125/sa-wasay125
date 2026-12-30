@@ -65,9 +65,9 @@ I build AI products end to end: the model, the API, the interface and the deploy
 
 **A dental camera app with AI that works offline.** Built at Smart Softech Services.
 
-- Streams live HD video from a Wi-Fi intraoral camera
-- Flags 14 types of finding on panoramic X-rays, for a dentist to confirm
-- Runs on Windows, Android and macOS, with an iPhone demo
+- Detects 12 types of finding and numbers the teeth on panoramic X-rays
+- I trained the RF-DETR models in PyTorch and compressed them to INT8 ONNX, so they run on a normal computer and patient images never leave it
+- A prototype that a dentist checks, not a diagnostic tool
 
 **[▶ See it and download](https://sa-wasay125.github.io/wic-download/)**
 
@@ -119,16 +119,16 @@ I build AI products end to end: the model, the API, the interface and the deploy
 ## Building now
 
 - **RoadWarden**, which spots six types of traffic violation on a plain CPU, with no GPU (code on request)
-- Hospital workflow automation, HL7/FHIR interfaces and dental imaging AI at Smart Softech Services
+- Dental imaging AI and a private LLM assistant for dentists at Smart Softech Services
 
 ## Tools I use
 
 | | |
 |---|---|
 | **AI** | PyTorch · TensorFlow · Hugging Face · LangChain · LangGraph · FAISS · Gemini · OpenAI |
-| **Vision** | OpenCV · YOLO · ONNX · OpenVINO |
+| **Vision** | RF-DETR · OpenCV · YOLO · ONNX · OpenVINO |
 | **Apps** | Python · SQL · FastAPI · Django · Streamlit |
-| **Healthcare** | HL7 v2 · FHIR · DICOM · UiPath |
-| **Shipping** | Docker · Kubernetes · AWS · MLflow |
+| **Healthcare** | DICOM · FDI tooth numbering · ICD-10 · HL7/ASTM basics |
+| **Shipping** | Docker · Kubernetes · AWS · CI/CD |
 
 <p align="center"><sub>The quickest way to reach me is <a href="https://linkedin.com/in/wasay-syed/">LinkedIn</a>.</sub></p>
