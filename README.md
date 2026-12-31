@@ -21,7 +21,7 @@ I build AI products end to end: the model, the API, the interface and the deploy
 
 ### Citewise
 
-**Ask questions across your PDFs and check every answer.** Each fact is cited by document and page, and the citation is checked against the text. If the documents don't say, it refuses instead of guessing.
+**Multi-document RAG: ask questions across all your PDFs and check every answer.** Each fact is cited by document and page, and the citation is checked against the text. If the documents don't say, it refuses instead of guessing.
 
 - 20 of 20 answers correct in its own fact-check suite, median reply 0.9 s
 - Searches each document separately, so long ones don't drown out short ones
