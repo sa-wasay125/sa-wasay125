@@ -88,17 +88,7 @@ Don't take my word for any of this. Pick one and test it yourself, free and with
 <summary><b>🔍 How Citewise decides whether to answer</b> (click to open)</summary>
 <br>
 
-```mermaid
-flowchart LR
-    Q["Search each PDF<br/>for your question"] --> G1{"Strong enough<br/>match?"}
-    G1 -- yes --> A["Write an answer from<br/>those passages only"]
-    A --> G2{"Does it answer<br/>the question?"}
-    G2 -- yes --> V["Check each citation,<br/>then show the page"]
-    G1 -- no --> R["Refuse"]
-    G2 -- no --> R
-    V ~~~ Z["______"]:::hide
-    classDef hide fill:none,stroke:none,color:transparent
-```
+<p align="center"><img src="assets/how-citewise.png" alt="Search each PDF; if the match is too weak, refuse. Otherwise write an answer from those passages, check it answers the question, check each citation and show the page." width="100%"></p>
 
 If nothing in your files matches well enough, the language model is never called. That makes a refusal free, and leaves nothing to make up.
 
@@ -108,18 +98,7 @@ If nothing in your files matches well enough, the language model is never called
 <summary><b>🔍 How EmotionEcho reads a mood without sending your video anywhere</b> (click to open)</summary>
 <br>
 
-```mermaid
-flowchart LR
-    subgraph B["Inside your browser"]
-        F["Face model<br/>one frame every 10 s"] -- "85%" --> X{"Mood"}
-        T["Tone model<br/>your voice in a call"] -- "15%" --> X
-    end
-    X -- "mood only" --> P["Server tracks how<br/>your mood moves"]
-    P --> G["Gemini writes<br/>the reply"]
-    W["What you say or type"] --> G
-    G ~~~ Z["______"]:::hide
-    classDef hide fill:none,stroke:none,color:transparent
-```
+<p align="center"><img src="assets/how-emotionecho.png" alt="Face (85%) and tone (15%) are combined into a mood inside your browser. Only the mood goes to the server; what you say or type goes to Gemini, which writes the reply." width="100%"></p>
 
 Your face carries most of the weight, so your tone of voice can tip a close call but never decide alone. In a call, what you say does go to Gemini, so that your buddy can answer.
 
@@ -180,16 +159,7 @@ Your face carries most of the weight, so your tone of voice can tip a close call
 <summary><b>🔍 How RoadWarden avoids false alarms</b> (click to open)</summary>
 <br>
 
-```mermaid
-flowchart LR
-    D["Find and follow<br/>each vehicle"] --> R["Check six<br/>violation rules"]
-    R --> E{"Enough<br/>evidence?"}
-    E -- "not yet" --> R
-    E -- yes --> C["Save a blurred clip<br/>and seal the record"]
-    C --> H["A person<br/>decides"]
-    H ~~~ Z["______"]:::hide
-    classDef hide fill:none,stroke:none,color:transparent
-```
+<p align="center"><img src="assets/how-roadwarden.png" alt="Find and follow each vehicle, check six rules until there is enough evidence, save a blurred clip and seal the record, then a person decides." width="100%"></p>
 
 In 36 minutes of simulated traffic it raised **1 false alarm, against 1,334** for a simple frame-by-frame detector. That tests the decision logic only: real-road accuracy still has to be measured.
 
