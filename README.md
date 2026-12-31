@@ -13,8 +13,8 @@
 <p align="center">
   <a href="#try-it-in-a-minute"><b>Try it in a minute</b></a> &nbsp;·&nbsp;
   <a href="#live-projects">Live projects</a> &nbsp;·&nbsp;
-  <a href="#at-work">At work</a> &nbsp;·&nbsp;
   <a href="#computer-vision">Computer vision</a> &nbsp;·&nbsp;
+  <a href="#at-work">At work</a> &nbsp;·&nbsp;
   <a href="#team-projects">Team projects</a> &nbsp;·&nbsp;
   <a href="#what-would-you-do">Quick quiz</a> &nbsp;·&nbsp;
   <a href="#experience">Experience</a>
@@ -22,9 +22,9 @@
 
 ### Hi, I'm Wasay 👋
 
-I'm an AI/ML Engineer at **Smart Softech Services** in Hyderabad. I like building AI that shows how it reached an answer, and that says so when it doesn't know.
+I'm an AI/ML Engineer in Hyderabad. I like building AI that shows how it reached an answer, and that says so when it doesn't know.
 
-I build products end to end: I train or choose the model, write the API and the interface, then put it online so people can use it. So far that has meant a document assistant that names the page behind every fact, a companion that reads your mood inside your own browser, dental X-ray tools that work offline, and a traffic-violation engine that runs on an ordinary CPU.
+I build products end to end: I train or choose the model, write the API and the interface, then put it online so people can use it. So far that has meant a document assistant that names the page behind every fact, a companion that reads your mood inside your own browser, vision models that work offline, and a traffic-violation engine that runs on an ordinary CPU.
 
 I finished my B.E. in Computer Science (AI & ML) at Lords Institute of Engineering and Technology in 2026.
 
@@ -106,29 +106,6 @@ Your face carries most of the weight, so your tone of voice can tip a close call
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
-## At work
-
-<table>
-<tr>
-<td width="42%" valign="top">
-<a href="https://sa-wasay125.github.io/wic-download/"><img src="assets/wic.jpg" alt="WIC, the wireless intraoral camera app" width="100%"></a>
-</td>
-<td valign="top">
-
-### WIC
-
-**A dental camera app with AI that works offline.** Built at Smart Softech Services. Open a panoramic X-ray and it marks possible problems, numbers the teeth, and tells you which tooth each finding is on.
-
-- Detects 12 types of finding and numbers the teeth on panoramic X-rays
-- I trained the RF-DETR models in PyTorch and compressed them to INT8 ONNX, so they run on a normal computer and patient images never leave it
-- A prototype that a dentist checks, not a diagnostic tool
-
-**[▶ See it and download](https://sa-wasay125.github.io/wic-download/)**
-
-</td>
-</tr>
-</table>
-
 ## Computer vision
 
 <table>
@@ -164,6 +141,29 @@ Your face carries most of the weight, so your tone of voice can tip a close call
 In 36 minutes of simulated traffic it raised **1 false alarm, against 1,334** for a simple frame-by-frame detector. That tests the decision logic only: real-road accuracy still has to be measured.
 
 </details>
+
+## At work
+
+<table>
+<tr>
+<td width="42%" valign="top">
+<a href="https://sa-wasay125.github.io/wic-download/"><img src="assets/wic.jpg" alt="WIC, the wireless intraoral camera app" width="100%"></a>
+</td>
+<td valign="top">
+
+### WIC
+
+**Object detection that runs offline, inside a camera app.** Part of my day job. Open an X-ray image and it marks what it finds, then works out which tooth each finding belongs to.
+
+- One model detects 12 types of finding, another locates and numbers the teeth
+- I trained the RF-DETR models in PyTorch and compressed them to INT8 ONNX, so they run on a normal computer and the images never leave it
+- A prototype that a dentist checks, not a diagnostic tool
+
+**[▶ See it and download](https://sa-wasay125.github.io/wic-download/)**
+
+</td>
+</tr>
+</table>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
@@ -239,10 +239,10 @@ Four problems I ran into while building these. Pick your answer, then click to s
 </details>
 
 <details>
-<summary><b>4. A dentist's AI assistant is asked for an anaesthetic dose. Should the language model work it out?</b></summary>
+<summary><b>4. An AI assistant is asked for a number that has to be exactly right, such as a dose. Should the language model work it out?</b></summary>
 <br>
 
-**No.** Language models can get arithmetic wrong, and a dose has to be right. At work I moved that calculation out of the model and into tested code.
+**No.** Language models can get arithmetic wrong. I moved that calculation out of the model and into tested code, and left the model to handle the language.
 
 </details>
 
@@ -250,7 +250,7 @@ Four problems I ran into while building these. Pick your answer, then click to s
 
 | When | Where | What I worked on |
 |:--|:--|:--|
-| **Feb 2026 – now** | **Smart Softech Services**<br>AI/ML Engineer | Dental X-ray models that run on an ordinary computer, a private LLM assistant for dentists, and the dental module of a hospital information system |
+| **Feb 2026 – now** | **Smart Softech Services**<br>AI/ML Engineer | Object detection models for X-ray images that run on an ordinary computer, a private LLM assistant, and the application module around them in Java and Spring Boot |
 | Dec 2025 – Feb 2026 | **Amazon**<br>AI/ML Engineer (Externship) | A language-processing pipeline for more than 10,000 transcripts, with sentiment and theme analysis |
 | Mar – Jul 2025 | **TechZone Software Academy**<br>AI/ML Engineer (Internship) | A multi-agent teaching assistant in LangGraph that writes tests and plans lessons |
 | Nov – Dec 2024 | **RAM Infotech**<br>AI/ML Engineer (Internship) | A RAG prototype for insurance policy questions, and a model for claim risk |
@@ -258,7 +258,7 @@ Four problems I ran into while building these. Pick your answer, then click to s
 ## Building now
 
 - **RoadWarden:** getting it ready to test on real, labelled road footage
-- **Dental AI:** imaging models and a private LLM assistant for dentists at Smart Softech Services
+- **On-device AI:** imaging models and a private LLM assistant that don't need the cloud
 
 ## Tools I use
 
@@ -269,7 +269,6 @@ Four problems I ran into while building these. Pick your answer, then click to s
 | **Vision** | <img src="assets/tools/rf-detr.svg" alt="RF-DETR" height="22"> <img src="assets/tools/d-fine.svg" alt="D-FINE" height="22"> <img src="assets/tools/yolo.svg" alt="YOLO" height="22"> <img src="assets/tools/opencv.svg" alt="OpenCV" height="22"> <img src="assets/tools/onnx.svg" alt="ONNX Runtime" height="22"> <img src="assets/tools/openvino.svg" alt="OpenVINO" height="22"> |
 | **Apps** | <img src="assets/tools/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tools/django.svg" alt="Django" height="22"> <img src="assets/tools/streamlit.svg" alt="Streamlit" height="22"> <img src="assets/tools/java.svg" alt="Java" height="22"> <img src="assets/tools/spring-boot.svg" alt="Spring Boot" height="22"> <img src="assets/tools/javascript.svg" alt="JavaScript" height="22"> <img src="assets/tools/threejs.svg" alt="Three.js" height="22"> <img src="assets/tools/postgresql.svg" alt="PostgreSQL" height="22"> |
 | **Shipping** | <img src="assets/tools/docker.svg" alt="Docker" height="22"> <img src="assets/tools/kubernetes.svg" alt="Kubernetes" height="22"> <img src="assets/tools/aws.svg" alt="AWS" height="22"> <img src="assets/tools/github-actions.svg" alt="GitHub Actions" height="22"> |
-| **Healthcare** | DICOM · FDI tooth numbering · ICD-10 · HL7/ASTM basics |
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
