@@ -89,14 +89,14 @@ Don't take my word for any of this. Pick one and test it yourself, free and with
 
 ```mermaid
 flowchart LR
-    Q["Your question"] --> S["Search each<br/>PDF separately"]
-    S --> G1{"Strong enough<br/>match?"}
-    G1 -- no --> R["Refuse"]
+    Q["Search each PDF<br/>for your question"] --> G1{"Strong enough<br/>match?"}
     G1 -- yes --> A["Write an answer from<br/>those passages only"]
     A --> G2{"Does it answer<br/>the question?"}
+    G2 -- yes --> V["Check each citation,<br/>then show the page"]
+    G1 -- no --> R["Refuse"]
     G2 -- no --> R
-    G2 -- yes --> V["Check every citation<br/>and figure"]
-    V --> O["Answer with<br/>document and page"]
+    V ~~~ Z["______"]:::hide
+    classDef hide fill:none,stroke:none,color:transparent
 ```
 
 If nothing in your files matches well enough, the language model is never called. That makes a refusal free, and leaves nothing to make up.
@@ -109,15 +109,15 @@ If nothing in your files matches well enough, the language model is never called
 
 ```mermaid
 flowchart LR
-    subgraph B["Your browser"]
-        C["Camera frame<br/>every 10 s"] --> F["Face model<br/>Vision Transformer"]
-        M["Your voice<br/>in a call"] --> T["Tone model<br/>CNN"]
-        F -- "85%" --> X{"Combine"}
-        T -- "15%" --> X
+    subgraph B["Inside your browser"]
+        F["Face model<br/>one frame every 10 s"] -- "85%" --> X{"Mood"}
+        T["Tone model<br/>your voice in a call"] -- "15%" --> X
     end
-    X -- "mood only" --> P["API tracks how<br/>your mood moves"]
-    W["What you say<br/>or type"] --> G["Gemini writes<br/>the reply"]
-    P --> G
+    X -- "mood only" --> P["Server tracks how<br/>your mood moves"]
+    P --> G["Gemini writes<br/>the reply"]
+    W["What you say or type"] --> G
+    G ~~~ Z["______"]:::hide
+    classDef hide fill:none,stroke:none,color:transparent
 ```
 
 Your face carries most of the weight, so your tone of voice can tip a close call but never decide alone. In a call, what you say does go to Gemini, so that your buddy can answer.
@@ -179,14 +179,13 @@ Your face carries most of the weight, so your tone of voice can tip a close call
 
 ```mermaid
 flowchart LR
-    V["Video"] --> D["Find vehicles<br/>D-FINE"]
-    D --> T["Follow each one<br/>ByteTrack"]
-    T --> R["Six violation<br/>rules"]
-    R --> E{"Enough<br/>evidence yet?"}
-    E -- "not yet" --> N["Keep watching"]
-    N --> R
-    E -- yes --> C["Save blurred clip<br/>and seal the record"]
+    D["Find and follow<br/>each vehicle"] --> R["Check six<br/>violation rules"]
+    R --> E{"Enough<br/>evidence?"}
+    E -- "not yet" --> R
+    E -- yes --> C["Save a blurred clip<br/>and seal the record"]
     C --> H["A person<br/>decides"]
+    H ~~~ Z["______"]:::hide
+    classDef hide fill:none,stroke:none,color:transparent
 ```
 
 In 36 minutes of simulated traffic it raised **1 false alarm, against 1,334** for a simple frame-by-frame detector. That tests the decision logic only: real-road accuracy still has to be measured.
