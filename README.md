@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://citewise-rag.streamlit.app"><img src="assets/btn-citewise.svg" alt="Try Citewise" height="38"></a>
   <a href="https://emotion-echo-ten.vercel.app"><img src="assets/btn-emotionecho.svg" alt="Try EmotionEcho" height="38"></a>
+  <a href="https://citewise-rag.streamlit.app"><img src="assets/btn-citewise.svg" alt="Try Citewise" height="38"></a>
   <a href="https://sa-wasay125.github.io/roadwarden/"><img src="assets/btn-roadwarden.svg" alt="Try RoadWarden" height="38"></a>
   <a href="https://linkedin.com/in/wasay-syed/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="38"></a>
   <a href="mailto:sawasay135@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="38"></a>
@@ -34,9 +34,9 @@ Don't take my word for any of this. Pick one and test it yourself, free and with
 
 | Do this | Watch for this |
 |:--|:--|
+| 🎭 Open **[EmotionEcho](https://emotion-echo-ten.vercel.app)**, turn on your camera and talk. Then cover the camera. | The mood follows your face, and the guessing stops when it can't see one |
 | 📄 Open **[Citewise](https://citewise-rag.streamlit.app)** and ask its sample policies: *"How do I make a claim under each policy, and by when?"* | One answer from two policies, with a document and page beside each fact |
 | 🚫 Now ask it something the documents can't answer: *"Who is the CEO of Apple?"* | It refuses, and shows how weak the best match was |
-| 🎭 Open **[EmotionEcho](https://emotion-echo-ten.vercel.app)**, turn on your camera and talk. Then cover the camera. | The mood follows your face, and the guessing stops when it can't see one |
 | 🚦 Watch the **[RoadWarden](#computer-vision)** clip below | The car that stops at the line is left alone; the one that runs the red light is caught |
 
 <sub>EmotionEcho downloads its mood models (about 180 MB) on your first visit, so give it a moment.</sub>
@@ -45,24 +45,6 @@ Don't take my word for any of this. Pick one and test it yourself, free and with
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://citewise-rag.streamlit.app"><img src="assets/citewise.jpg" alt="Citewise: ask your documents, check every answer" width="100%"></a>
-
-### Citewise
-
-**Multi-document RAG: ask questions across all your PDFs and check every answer.** Policies and contracts are long, and the answer is often spread across several of them. Citewise puts it together, cites each fact by document and page, and checks the citation against the text. If the documents don't say, it refuses instead of guessing.
-
-- 20 of 20 answers correct in its own fact-check suite, median reply 0.9 s
-- Searches each document separately, so long ones don't drown out short ones
-- Your uploads stay in a private workspace
-- 52 automated tests, Docker ready
-
-`FastAPI` `FAISS` `BGE embeddings` `Groq` `Streamlit`
-
-**[▶ Open the app](https://citewise-rag.streamlit.app)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/citewise-rag)
-
-</td>
 <td width="50%" valign="top">
 
 <a href="https://emotion-echo-ten.vercel.app"><img src="assets/emotionecho.jpg" alt="EmotionEcho: someone to talk to who notices" width="100%"></a>
@@ -81,18 +63,26 @@ Don't take my word for any of this. Pick one and test it yourself, free and with
 **[▶ Open the app](https://emotion-echo-ten.vercel.app)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/emotion-echo)
 
 </td>
+<td width="50%" valign="top">
+
+<a href="https://citewise-rag.streamlit.app"><img src="assets/citewise.jpg" alt="Citewise: ask your documents, check every answer" width="100%"></a>
+
+### Citewise
+
+**Multi-document RAG: ask questions across all your PDFs and check every answer.** Policies and contracts are long, and the answer is often spread across several of them. Citewise puts it together, cites each fact by document and page, and checks the citation against the text. If the documents don't say, it refuses instead of guessing.
+
+- 20 of 20 answers correct in its own fact-check suite, median reply 0.9 s
+- Searches each document separately, so long ones don't drown out short ones
+- Your uploads stay in a private workspace
+- 52 automated tests, Docker ready
+
+`FastAPI` `FAISS` `BGE embeddings` `Groq` `Streamlit`
+
+**[▶ Open the app](https://citewise-rag.streamlit.app)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/citewise-rag)
+
+</td>
 </tr>
 </table>
-
-<details>
-<summary><b>🔍 How Citewise decides whether to answer</b> (click to open)</summary>
-<br>
-
-<p align="center"><img src="assets/how-citewise.png" alt="Search each PDF; if the match is too weak, refuse. Otherwise write an answer from those passages, check it answers the question, check each citation and show the page." width="100%"></p>
-
-If nothing in your files matches well enough, the language model is never called. That makes a refusal free, and leaves nothing to make up.
-
-</details>
 
 <details>
 <summary><b>🔍 How EmotionEcho reads a mood without sending your video anywhere</b> (click to open)</summary>
@@ -101,6 +91,16 @@ If nothing in your files matches well enough, the language model is never called
 <p align="center"><img src="assets/how-emotionecho.png" alt="Face (85%) and tone (15%) are combined into a mood inside your browser. Only the mood goes to the server; what you say or type goes to Gemini, which writes the reply." width="100%"></p>
 
 Your face carries most of the weight, so your tone of voice can tip a close call but never decide alone. In a call, what you say does go to Gemini, so that your buddy can answer.
+
+</details>
+
+<details>
+<summary><b>🔍 How Citewise decides whether to answer</b> (click to open)</summary>
+<br>
+
+<p align="center"><img src="assets/how-citewise.png" alt="Search each PDF; if the match is too weak, refuse. Otherwise write an answer from those passages, check it answers the question, check each citation and show the page." width="100%"></p>
+
+If nothing in your files matches well enough, the language model is never called. That makes a refusal free, and leaves nothing to make up.
 
 </details>
 
