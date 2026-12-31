@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Abdul Wasay Syed, AI/ML Engineer" width="100%">
+  <img src="assets/header.svg" alt="Abdul Wasay Syed, AI/ML Engineer. Working products you can open and try." width="100%">
 </p>
 
 <p align="center">
@@ -9,7 +9,36 @@
   <a href="mailto:sawasay135@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="38"></a>
 </p>
 
-I build AI products end to end: the model, the API, the interface and the deployment. AI/ML Engineer at Smart Softech Services, Hyderabad. B.E. in Computer Science (AI & ML), Lords Institute of Engineering and Technology, class of 2026.
+<p align="center">
+  <a href="#try-it-in-a-minute"><b>Try it in a minute</b></a> &nbsp;·&nbsp;
+  <a href="#live-projects">Live projects</a> &nbsp;·&nbsp;
+  <a href="#at-work">At work</a> &nbsp;·&nbsp;
+  <a href="#computer-vision">Computer vision</a> &nbsp;·&nbsp;
+  <a href="#team-projects">Team projects</a> &nbsp;·&nbsp;
+  <a href="#what-would-you-do">Quick quiz</a> &nbsp;·&nbsp;
+  <a href="#experience">Experience</a>
+</p>
+
+### Hi, I'm Wasay 👋
+
+I'm an AI/ML Engineer at **Smart Softech Services** in Hyderabad. I like building AI that shows how it reached an answer, and that says so when it doesn't know.
+
+I build products end to end: I train or choose the model, write the API and the interface, then put it online so people can use it. So far that has meant a document assistant that names the page behind every fact, a companion that reads your mood inside your own browser, dental X-ray tools that work offline, and a traffic-violation engine that runs on an ordinary CPU.
+
+I finished my B.E. in Computer Science (AI & ML) at Lords Institute of Engineering and Technology in 2026.
+
+## Try it in a minute
+
+Don't take my word for any of this. Pick one and test it yourself, free and without signing up.
+
+| Do this | Watch for this |
+|:--|:--|
+| 📄 Open **[Citewise](https://citewise-rag.streamlit.app)** and ask its sample policies: *"How do I make a claim under each policy, and by when?"* | One answer from two policies, with a document and page beside each fact |
+| 🚫 Now ask it something the documents can't answer: *"Who is the CEO of Apple?"* | It refuses, and shows how weak the best match was |
+| 🎭 Open **[EmotionEcho](https://emotion-echo-ten.vercel.app)**, turn on your camera and talk. Then cover the camera. | The mood follows your face, and the guessing stops when it can't see one |
+| 🚦 Watch the **[RoadWarden](#computer-vision)** clip below | The car that stops at the line is left alone; the one that runs the red light is caught |
+
+<sub>EmotionEcho downloads its mood models (about 180 MB) on your first visit, so give it a moment.</sub>
 
 ## Live projects
 
@@ -21,10 +50,11 @@ I build AI products end to end: the model, the API, the interface and the deploy
 
 ### Citewise
 
-**Multi-document RAG: ask questions across all your PDFs and check every answer.** Each fact is cited by document and page, and the citation is checked against the text. If the documents don't say, it refuses instead of guessing.
+**Multi-document RAG: ask questions across all your PDFs and check every answer.** Policies and contracts are long, and the answer is often spread across several of them. Citewise puts it together, cites each fact by document and page, and checks the citation against the text. If the documents don't say, it refuses instead of guessing.
 
 - 20 of 20 answers correct in its own fact-check suite, median reply 0.9 s
 - Searches each document separately, so long ones don't drown out short ones
+- Your uploads stay in a private workspace
 - 52 automated tests, Docker ready
 
 `FastAPI` `FAISS` `BGE embeddings` `Groq` `Streamlit`
@@ -38,11 +68,12 @@ I build AI products end to end: the model, the API, the interface and the deploy
 
 ### EmotionEcho
 
-**A companion that notices how you look and sound, not just what you type.** Talk to it like a video call, and it adapts as your mood changes.
+**A companion that notices how you look and sound, not just what you type.** Pick one of three buddies, each with their own voice, then type or talk like a video call. It adapts as your mood changes, and notices when you start to feel better.
 
 - Mood is read in your browser, so camera video never leaves your device
 - Vision Transformer and audio CNN, trained in PyTorch and exported to ONNX
 - No face in view means no guess
+- Ends with a short summary of how your mood moved
 
 `PyTorch` `ONNX Runtime Web` `FastAPI` `Gemini` `JavaScript`
 
@@ -51,6 +82,49 @@ I build AI products end to end: the model, the API, the interface and the deploy
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>🔍 How Citewise decides whether to answer</b> (click to open)</summary>
+<br>
+
+```mermaid
+flowchart LR
+    Q["Your question"] --> S["Search each<br/>PDF separately"]
+    S --> G1{"Strong enough<br/>match?"}
+    G1 -- no --> R["Refuse"]
+    G1 -- yes --> A["Write an answer from<br/>those passages only"]
+    A --> G2{"Does it answer<br/>the question?"}
+    G2 -- no --> R
+    G2 -- yes --> V["Check every citation<br/>and figure"]
+    V --> O["Answer with<br/>document and page"]
+```
+
+If nothing in your files matches well enough, the language model is never called. That makes a refusal free, and leaves nothing to make up.
+
+</details>
+
+<details>
+<summary><b>🔍 How EmotionEcho reads a mood without sending your video anywhere</b> (click to open)</summary>
+<br>
+
+```mermaid
+flowchart LR
+    subgraph B["Your browser"]
+        C["Camera frame<br/>every 10 s"] --> F["Face model<br/>Vision Transformer"]
+        M["Your voice<br/>in a call"] --> T["Tone model<br/>CNN"]
+        F -- "85%" --> X{"Combine"}
+        T -- "15%" --> X
+    end
+    X -- "mood only" --> P["API tracks how<br/>your mood moves"]
+    W["What you say<br/>or type"] --> G["Gemini writes<br/>the reply"]
+    P --> G
+```
+
+Your face carries most of the weight, so your tone of voice can tip a close call but never decide alone. In a call, what you say does go to Gemini, so that your buddy can answer.
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## At work
 
@@ -63,7 +137,7 @@ I build AI products end to end: the model, the API, the interface and the deploy
 
 ### WIC
 
-**A dental camera app with AI that works offline.** Built at Smart Softech Services.
+**A dental camera app with AI that works offline.** Built at Smart Softech Services. Open a panoramic X-ray and it marks possible problems, numbers the teeth, and tells you which tooth each finding is on.
 
 - Detects 12 types of finding and numbers the teeth on panoramic X-rays
 - I trained the RF-DETR models in PyTorch and compressed them to INT8 ONNX, so they run on a normal computer and patient images never leave it
@@ -86,10 +160,11 @@ I build AI products end to end: the model, the API, the interface and the deploy
 
 ### RoadWarden
 
-**Traffic-violation detection that would rather stay silent than be wrong.** It checks six violations on an ordinary CPU, and a person reviews every case.
+**Traffic-violation detection that would rather stay silent than be wrong.** It checks six violations, from red-light jumps to triple riding, on an ordinary CPU. A person reviews every case.
 
 - Finds 93% of motorcycles on held-out photos of Indian traffic
 - Confirms a violation with a statistical test across frames, not a single picture
+- Reads number plates, or marks them unread when the frames disagree
 - Blurred evidence clips in a tamper-evident ledger
 
 `ONNX Runtime` `OpenVINO` `PyTorch` `FastAPI` `Docker` &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/roadwarden)
@@ -97,6 +172,28 @@ I build AI products end to end: the model, the API, the interface and the deploy
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>🔍 How RoadWarden avoids false alarms</b> (click to open)</summary>
+<br>
+
+```mermaid
+flowchart LR
+    V["Video"] --> D["Find vehicles<br/>D-FINE"]
+    D --> T["Follow each one<br/>ByteTrack"]
+    T --> R["Six violation<br/>rules"]
+    R --> E{"Enough<br/>evidence yet?"}
+    E -- "not yet" --> N["Keep watching"]
+    N --> R
+    E -- yes --> C["Save blurred clip<br/>and seal the record"]
+    C --> H["A person<br/>decides"]
+```
+
+In 36 minutes of simulated traffic it raised **1 false alarm, against 1,334** for a simple frame-by-frame detector. That tests the decision logic only: real-road accuracy still has to be measured.
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## Team projects
 
@@ -139,18 +236,75 @@ I build AI products end to end: the model, the API, the interface and the deploy
 </tr>
 </table>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## What would you do?
+
+Four problems I ran into while building these. Pick your answer, then click to see mine.
+
+<details>
+<summary><b>1. The documents don't contain the answer. What should the AI say?</b></summary>
+<br>
+
+**"It isn't in your documents."** Citewise scores how well your files match the question. Below 45%, it stops before calling the language model, so a confident guess never gets written.
+
+</details>
+
+<details>
+<summary><b>2. The camera can't find a face, but the microphone still hears a voice. What mood should it show?</b></summary>
+<br>
+
+**None.** The voice might belong to someone else in the room. EmotionEcho skips that reading and tells you, because a wrong mood is worse than no mood.
+
+</details>
+
+<details>
+<summary><b>3. One video frame shows three people on a motorcycle. Is that a violation?</b></summary>
+<br>
+
+**Not yet.** One frame could be a detection error, or a pedestrian standing behind the bike. RoadWarden adds up evidence frame by frame and confirms a case only when a statistical test is satisfied. Then a person decides.
+
+</details>
+
+<details>
+<summary><b>4. A dentist's AI assistant is asked for an anaesthetic dose. Should the language model work it out?</b></summary>
+<br>
+
+**No.** Language models can get arithmetic wrong, and a dose has to be right. At work I moved that calculation out of the model and into tested code.
+
+</details>
+
+## Experience
+
+| When | Where | What I worked on |
+|:--|:--|:--|
+| **Feb 2026 – now** | **Smart Softech Services**<br>AI/ML Engineer | Dental X-ray models that run on an ordinary computer, a private LLM assistant for dentists, and the dental module of a hospital information system |
+| Dec 2025 – Feb 2026 | **Amazon**<br>AI/ML Engineer (Externship) | A language-processing pipeline for more than 10,000 transcripts, with sentiment and theme analysis |
+| Mar – Jul 2025 | **TechZone Software Academy**<br>AI/ML Engineer (Internship) | A multi-agent teaching assistant in LangGraph that writes tests and plans lessons |
+| Nov – Dec 2024 | **RAM Infotech**<br>AI/ML Engineer (Internship) | A RAG prototype for insurance policy questions, and a model for claim risk |
+
 ## Building now
 
-- Dental imaging AI and a private LLM assistant for dentists at Smart Softech Services
+- **RoadWarden:** getting it ready to test on real, labelled road footage
+- **Dental AI:** imaging models and a private LLM assistant for dentists at Smart Softech Services
 
 ## Tools I use
 
 | | |
-|---|---|
-| **AI** | PyTorch · TensorFlow · Hugging Face · LangChain · LangGraph · FAISS · Gemini · OpenAI |
-| **Vision** | RF-DETR · OpenCV · YOLO · ONNX · OpenVINO |
-| **Apps** | Python · SQL · FastAPI · Django · Streamlit |
+|:--|:--|
+| **Language AI** | <img src="assets/tools/langchain.svg" alt="LangChain" height="22"> <img src="assets/tools/langgraph.svg" alt="LangGraph" height="22"> <img src="assets/tools/faiss.svg" alt="FAISS" height="22"> <img src="assets/tools/hugging-face.svg" alt="Hugging Face" height="22"> <img src="assets/tools/ollama.svg" alt="Ollama" height="22"> <img src="assets/tools/qwen.svg" alt="Qwen" height="22"> <img src="assets/tools/gemini.svg" alt="Gemini API" height="22"> <img src="assets/tools/openai.svg" alt="OpenAI API" height="22"> <img src="assets/tools/groq.svg" alt="Groq API" height="22"> |
+| **Machine learning** | <img src="assets/tools/python.svg" alt="Python" height="22"> <img src="assets/tools/pytorch.svg" alt="PyTorch" height="22"> <img src="assets/tools/tensorflow.svg" alt="TensorFlow" height="22"> <img src="assets/tools/scikit-learn.svg" alt="scikit-learn" height="22"> |
+| **Vision** | <img src="assets/tools/rf-detr.svg" alt="RF-DETR" height="22"> <img src="assets/tools/d-fine.svg" alt="D-FINE" height="22"> <img src="assets/tools/yolo.svg" alt="YOLO" height="22"> <img src="assets/tools/opencv.svg" alt="OpenCV" height="22"> <img src="assets/tools/onnx.svg" alt="ONNX Runtime" height="22"> <img src="assets/tools/openvino.svg" alt="OpenVINO" height="22"> |
+| **Apps** | <img src="assets/tools/fastapi.svg" alt="FastAPI" height="22"> <img src="assets/tools/django.svg" alt="Django" height="22"> <img src="assets/tools/streamlit.svg" alt="Streamlit" height="22"> <img src="assets/tools/java.svg" alt="Java" height="22"> <img src="assets/tools/spring-boot.svg" alt="Spring Boot" height="22"> <img src="assets/tools/javascript.svg" alt="JavaScript" height="22"> <img src="assets/tools/threejs.svg" alt="Three.js" height="22"> <img src="assets/tools/postgresql.svg" alt="PostgreSQL" height="22"> |
+| **Shipping** | <img src="assets/tools/docker.svg" alt="Docker" height="22"> <img src="assets/tools/kubernetes.svg" alt="Kubernetes" height="22"> <img src="assets/tools/aws.svg" alt="AWS" height="22"> <img src="assets/tools/github-actions.svg" alt="GitHub Actions" height="22"> |
 | **Healthcare** | DICOM · FDI tooth numbering · ICD-10 · HL7/ASTM basics |
-| **Shipping** | Docker · Kubernetes · AWS · CI/CD |
 
-<p align="center"><sub>The quickest way to reach me is <a href="https://linkedin.com/in/wasay-syed/">LinkedIn</a>.</sub></p>
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+### Let's talk
+
+Tell me which demo you tried and what broke, or ask how any of it works.
+
+- 💬 [Message me on LinkedIn](https://linkedin.com/in/wasay-syed/), the quickest way to reach me
+- ✉️ [Ask how something works](mailto:sawasay135@gmail.com?subject=A%20question%20about%20one%20of%20your%20projects)
+- 🤝 [Talk about working together](mailto:sawasay135@gmail.com?subject=Working%20together)

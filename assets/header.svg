@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Abdul Wasay Syed, AI/ML Engineer. Working products you can open and try.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#1b3a4b"/></linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#8fb3c4" opacity=".16"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="m"><rect width="1200" height="340" fill="url(#fade)"/></mask>
+    <clipPath id="c"><rect width="1200" height="340" rx="16"/></clipPath>
+    <style>
+      .t{font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .flow{stroke-dasharray:6 8;animation:f 1.4s linear infinite}
+      .say{opacity:0;animation:s 14s infinite}
+      .s1{opacity:1}
+      .s2{animation-delay:3.5s}.s3{animation-delay:7s}.s4{animation-delay:10.5s}
+      .live{animation:p 2.8s ease-in-out infinite}
+      @keyframes f{to{stroke-dashoffset:-28}}
+      @keyframes s{0%{opacity:0;transform:translateY(10px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-8px)}}
+      @keyframes p{50%{stroke-opacity:0}}
+      @media (prefers-reduced-motion:reduce){.flow,.say,.live{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#dots)" mask="url(#m)"/>
+  </g>
+  <text class="t" x="60" y="124" font-size="68" font-weight="800" fill="#fff" letter-spacing="-1.4">Abdul Wasay Syed</text>
+  <text class="t" x="62" y="170" font-size="29" fill="#cfe3ee">AI/ML Engineer</text>
+  <rect x="62" y="206" width="5" height="78" rx="2.5" fill="#f2b84b"/>
+  <g class="t" font-size="27" font-weight="600" fill="#f2b84b">
+    <text class="say s1" x="86" y="235">Document AI that cites the page it used.</text>
+    <text class="say s2" x="86" y="235">Mood AI that runs inside your browser.</text>
+    <text class="say s3" x="86" y="235">X-ray AI that works without internet.</text>
+    <text class="say s4" x="86" y="235">Traffic AI that runs on an ordinary CPU.</text>
+  </g>
+  <text class="t" x="86" y="274" font-size="23" fill="#a9c6d4">Working products you can open and try.</text>
+  <g fill="none" stroke="#f2b84b" stroke-width="2.4">
+    <path class="flow" d="M836 82 H862 V170 H888"/>
+    <path class="flow" d="M836 170 H888"/>
+    <path class="flow" d="M836 258 H862 V170 H888"/>
+    <path class="flow" d="M1022 170 H1052"/>
+  </g>
+  <g class="m" font-size="17" text-anchor="middle">
+    <g fill="#10283a" stroke="#4f7d92" stroke-width="1.6">
+      <rect x="710" y="56" width="126" height="52" rx="9"/><rect x="710" y="144" width="126" height="52" rx="9"/><rect x="710" y="232" width="126" height="52" rx="9"/><rect x="888" y="144" width="134" height="52" rx="9"/>
+    </g>
+    <rect class="live" x="1046" y="138" width="116" height="64" rx="13" fill="none" stroke="#f2b84b" stroke-width="2" stroke-opacity=".55"/>
+    <rect x="1052" y="144" width="104" height="52" rx="9" fill="#f2b84b"/>
+    <g fill="#dcebf2"><text x="773" y="88">documents</text><text x="773" y="176">camera</text><text x="773" y="264">voice</text><text x="955" y="176">model + API</text></g>
+    <text x="1104" y="176" fill="#1a1407" font-weight="700">live app</text>
+  </g>
+</svg>
