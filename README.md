@@ -149,7 +149,7 @@ Your face carries most of the weight, so your tone of voice can tip a close call
 
 `ONNX Runtime` `OpenVINO` `PyTorch` `FastAPI` `Docker`
 
-**[▶ Open the demo](https://sa-wasay125.github.io/roadwarden/)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/roadwarden)
+**[▶ Open the demo](https://sa-wasay125.github.io/roadwarden/)** &nbsp;·&nbsp; [🎥 Watch the video](https://sa-wasay125.github.io/roadwarden/assets/roadwarden_demo.mp4) &nbsp;·&nbsp; [📝 Read the blog post](https://sa-wasay125.github.io/roadwarden/blog/) &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/roadwarden)
 
 </td>
 </tr>
