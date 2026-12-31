@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://citewise-rag.streamlit.app"><img src="assets/btn-citewise.svg" alt="Try Citewise" height="38"></a>
   <a href="https://emotion-echo-ten.vercel.app"><img src="assets/btn-emotionecho.svg" alt="Try EmotionEcho" height="38"></a>
+  <a href="https://sa-wasay125.github.io/roadwarden/"><img src="assets/btn-roadwarden.svg" alt="Try RoadWarden" height="38"></a>
   <a href="https://linkedin.com/in/wasay-syed/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="38"></a>
   <a href="mailto:sawasay135@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="38"></a>
 </p>
@@ -154,7 +155,7 @@ Your face carries most of the weight, so your tone of voice can tip a close call
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/sa-wasay125/roadwarden"><img src="assets/roadwarden.gif" alt="RoadWarden confirming triple riding and a red-light jump in its traffic simulator" width="100%"></a>
+<a href="https://sa-wasay125.github.io/roadwarden/"><img src="assets/roadwarden.gif" alt="RoadWarden confirming triple riding and a red-light jump in its traffic simulator" width="100%"></a>
 </td>
 <td valign="top">
 
@@ -167,7 +168,9 @@ Your face carries most of the weight, so your tone of voice can tip a close call
 - Reads number plates, or marks them unread when the frames disagree
 - Blurred evidence clips in a tamper-evident ledger
 
-`ONNX Runtime` `OpenVINO` `PyTorch` `FastAPI` `Docker` &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/roadwarden)
+`ONNX Runtime` `OpenVINO` `PyTorch` `FastAPI` `Docker`
+
+**[▶ Open the demo](https://sa-wasay125.github.io/roadwarden/)** &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/roadwarden)
 
 </td>
 </tr>
