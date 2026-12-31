@@ -75,6 +75,29 @@ I build AI products end to end: the model, the API, the interface and the deploy
 </tr>
 </table>
 
+## Computer vision
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sa-wasay125/roadwarden"><img src="assets/roadwarden.gif" alt="RoadWarden confirming triple riding and a red-light jump in its traffic simulator" width="100%"></a>
+</td>
+<td valign="top">
+
+### RoadWarden
+
+**Traffic-violation detection that would rather stay silent than be wrong.** It checks six violations on an ordinary CPU, and a person reviews every case.
+
+- Finds 93% of motorcycles on held-out photos of Indian traffic
+- Confirms a violation with a statistical test across frames, not a single picture
+- Blurred evidence clips in a tamper-evident ledger
+
+`ONNX Runtime` `OpenVINO` `PyTorch` `FastAPI` `Docker` &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/roadwarden)
+
+</td>
+</tr>
+</table>
+
 ## Team projects
 
 <table>
@@ -118,7 +141,6 @@ I build AI products end to end: the model, the API, the interface and the deploy
 
 ## Building now
 
-- **RoadWarden**, which spots six types of traffic violation on a plain CPU, with no GPU &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/roadwarden)
 - Dental imaging AI and a private LLM assistant for dentists at Smart Softech Services
 
 ## Tools I use
