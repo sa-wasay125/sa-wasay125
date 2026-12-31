@@ -118,7 +118,7 @@ I build AI products end to end: the model, the API, the interface and the deploy
 
 ## Building now
 
-- **RoadWarden**, which spots six types of traffic violation on a plain CPU, with no GPU (code on request)
+- **RoadWarden**, which spots six types of traffic violation on a plain CPU, with no GPU &nbsp;·&nbsp; [Code](https://github.com/sa-wasay125/roadwarden)
 - Dental imaging AI and a private LLM assistant for dentists at Smart Softech Services
 
 ## Tools I use
